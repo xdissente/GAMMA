@@ -1,4 +1,4 @@
-# lfRebecca
+# stock
 
 ## 1. Setting up
 
