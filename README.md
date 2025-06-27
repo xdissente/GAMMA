@@ -1,4 +1,4 @@
-# stock
+# tamaina
 
 ## 1. Setting up
 
