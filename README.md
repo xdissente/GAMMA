@@ -1,4 +1,4 @@
-# tamaina
+# GAMMA
 
 ## 1. Setting up
 
